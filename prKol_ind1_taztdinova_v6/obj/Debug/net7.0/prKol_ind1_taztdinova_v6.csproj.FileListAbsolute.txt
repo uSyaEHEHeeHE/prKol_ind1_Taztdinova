@@ -1,0 +1,15 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\bin\Debug\net7.0\prKol_ind1_taztdinova_v6.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\bin\Debug\net7.0\prKol_ind1_taztdinova_v6.deps.json
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\bin\Debug\net7.0\prKol_ind1_taztdinova_v6.runtimeconfig.json
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\bin\Debug\net7.0\prKol_ind1_taztdinova_v6.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\bin\Debug\net7.0\prKol_ind1_taztdinova_v6.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.AssemblyInfoInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.AssemblyInfo.cs
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\refint\prKol_ind1_taztdinova_v6.dll
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\prKol_ind1_taztdinova_v6.genruntimeconfig.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\prKol_ind1_taztdinova_v6\obj\Debug\net7.0\ref\prKol_ind1_taztdinova_v6.dll
